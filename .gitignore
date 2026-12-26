@@ -1,0 +1,12 @@
+/kit/
+/dist/
+/upstream/
+/store-tools/
+/USB/
+/releases/
+/verify/
+/preview0*/
+/preview.bin
+/MGU-SimpleDashboard-USB.zip
+__pycache__/
+*.log

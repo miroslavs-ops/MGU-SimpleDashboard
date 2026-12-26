@@ -1,0 +1,115 @@
+pl	en	de	ru
+Obroty silnika	Engine speed	Motordrehzahl	Обороты двигателя
+Ciśnienie oleju	Oil pressure	Öldruck	Давление масла
+Olej ponad minimum	Oil above minimum	Öl über Minimum	Масло сверх минимума
+Poziom oleju	Oil level	Ölstand	Уровень масла
+Przepustnica	Throttle	Drosselklappe	Дроссельная заслонка
+Pedał gazu	Accelerator pedal	Gaspedal	Педаль газа
+Moment obrotowy	Torque	Drehmoment	Крутящий момент
+Moc silnika	Engine power	Motorleistung	Мощность двигателя
+Ciecz chłodząca	Coolant	Kühlmittel	Охлаждающая жидкость
+Olej silnika	Engine oil	Motoröl	Масло двигателя
+Olej skrzyni	Transmission oil	Getriebeöl	Масло АКПП
+Powietrze dolotu	Intake air	Ansaugluft	Воздух на впуске
+Wylot chłodnicy	Radiator outlet	Kühlerausgang	Выход радиатора
+Przed przepustnicą	Pre-throttle air	Vor Drosselklappe	Перед дросселем
+Temp. zewnętrzna	Outside temperature	Umgebungstemperatur	Температура снаружи
+Dolot – otoczenie	Intake – ambient	Ansaugluft – Umgebung	Впуск – окружающий воздух
+Boost	Boost	Ladedruck	Наддув
+Boost zadany	Target boost	Ladedruck Soll	Заданный наддув
+Odchyłka boost	Boost deviation	Ladedruckabweichung	Отклонение наддува
+Ciśnienie absolutne	Absolute pressure	Absolutdruck	Абсолютное давление
+Ciśnienie otoczenia	Ambient pressure	Umgebungsdruck	Атмосферное давление
+Napełnienie cylindrów	Cylinder filling	Zylinderfüllung	Наполнение цилиндров
+Napełnienie zadane	Target filling	Sollfüllung	Заданное наполнение
+Ciśnienie HPFP	HPFP pressure	Kraftstoffhochdruck	Давление ТНВД
+Ciśnienie LPFP	LPFP pressure	Kraftstoffniederdruck	Низкое давление топлива
+Lambda	Lambda	Lambda	Лямбда
+Lambda zadana	Target lambda	Lambda Soll	Заданная лямбда
+AFR	Air/fuel ratio	Luft-Kraftstoff-Verhältnis	Воздух / топливо
+Poziom paliwa	Fuel level	Tankinhalt	Уровень топлива
+Zasięg	Range	Reichweite	Запас хода
+Kąt zapłonu	Ignition timing	Zündwinkel	Угол зажигания
+Korekta stukowa	Knock retard	Klopfregelung	Коррекция по детонации
+Adaptacja stukowa	Knock adaptation	Klopfadaption	Адаптация по детонации
+Zapłon cylindrów	Timing by cylinder	Zündung je Zylinder	Зажигание по цилиндрам
+Wypadanie zapłonów	Misfires	Zündaussetzer	Пропуски зажигания
+Prędkość	Speed	Geschwindigkeit	Скорость
+Przysp. wzdłużne	Longitudinal accel.	Längsbeschleunigung	Продольное ускорение
+Przysp. boczne	Lateral accel.	Querbeschleunigung	Поперечное ускорение
+Kąt kierownicy	Steering angle	Lenkwinkel	Угол поворота руля
+Ciśnienie opon	Tyre pressures	Reifendruck	Давление в шинах
+Temperatura opon	Tyre temperatures	Reifentemperatur	Температура шин
+Silnik i układ olejowy	Engine and lubrication	Motor und Schmierung	Двигатель и смазка
+Temperatury	Temperatures	Temperaturen	Температуры
+Doładowanie	Boost control	Ladedruckregelung	Управление наддувом
+Układ paliwowy	Fuel system	Kraftstoffsystem	Топливная система
+Zapłon i spalanie	Ignition and combustion	Zündung und Verbrennung	Зажигание и сгорание
+Parametry jazdy	Driving data	Fahrdaten	Данные движения
+LP	FL	VL	ПЛ
+PP	FR	VR	ПП
+LT	RL	HL	ЗЛ
+PT	RR	HR	ЗП
+CYL	CYL	ZYL	ЦИЛ
+KM	PS	PS	л.с.
+rpm	rpm	U/min	об/мин
+Nm	Nm	Nm	Нм
+km/h	km/h	km/h	км/ч
+km	km	km	км
+bar	bar	bar	бар
+hPa	hPa	hPa	гПа
+l	l	l	л
+mm	mm	mm	мм
+Bieg	Gear	Gang	Передача
+Napięcie	Voltage	Spannung	Напряжение
+Tryb	Mode	Modus	Режим
+D (domyślnie)	D (default)	D (Standard)	D (по умолчанию)
+Ciśnienie	Pressure	Druck	Давление
+Ciśnienie abs.	Abs. pressure	Absolutdruck	Абс. давление
+Zadane abs.	Abs. target	Soll absolut	Зад. абс. давление
+Zapłon	Ignition	Zündung	Зажигание
+Wypadanie	Misfires	Aussetzer	Пропуски
+Razem	Total	Gesamt	Всего
++ Dodaj	+ Add	+ Hinzufügen	+ Добавить
+Dodaj	Add	Hinzufügen	Добавить
+Wyczyść	Clear	Leeren	Очистить
+Kafelki	Tiles	Kacheln	Плитки
+Wybierz kafelek	Select a tile	Kachel wählen	Выберите плитку
+Wybierz parametr	Select a reading	Messwert wählen	Выберите параметр
+Kafelek	Tile	Kachel	Плитка
+Wróć	Back	Zurück	Назад
+Zamknij	Close	Fertig	Закрыть
+DEMO · odczyty wyłączone	DEMO · readings disabled	DEMO · Messwerte deaktiviert	ДЕМО · опрос отключён
+Odpowiedzi	Replies	Antworten	Ответы
+Brak odpowiedzi	No reply	Keine Antwort	Нет ответа
+Blokady	Blocked	Blockiert	Заблокировано
+Dalej	Next	Weiter	Далее
+Wybierz	Select	Auswählen	Выбрать
+Poprzedni	Previous	Vorherige	Назад по списку
+Zmień widok	Switch view	Ansicht wechseln	Сменить вид
+Zapisz raport	Save report	Bericht speichern	Сохранить отчёт
+Reset szczytów	Reset peaks	Spitzenwerte löschen	Сбросить пики
+Błąd zapisu	Save failed	Speichern fehlgeschlagen	Ошибка записи
+Raport zapisany	Report saved	Bericht gespeichert	Отчёт сохранён
+Wstrzymano	Paused	Pausiert	Пауза
+MGU połączone	MGU connected	MGU verbunden	MGU подключён
+Dane	Data	Daten	Данные
+Brak danych	No data	Keine Daten	Нет данных
+DEMO	DEMO	DEMO	ДЕМО
+Wskaźniki	Gauges	Anzeigen	Приборы
+Dziennik	Log	Protokoll	Журнал
+Ustawienia	Settings	Einstellungen	Настройки
+Motyw	Theme	Design	Тема
+Układ	Layout	Ansicht	Вид
+Full screen	Full screen	Vollbild	Полный экран
+Standard	Standard	Standard	Стандартный
+Renderer	Renderer	Grafikausgabe	Отрисовка
+GPU 60 fps (default)	GPU 60 fps (default)	GPU 60 fps (Standard)	GPU 60 кадр/с (по умолчанию)
+Software	Software	Software	Программная
+Dane demonstracyjne	Demo data	Demodaten	Демоданные
+Wyłączone	Off	Aus	Выкл.
+Włączone	On	Ein	Вкл.
+Przywróć układ domyślny	Restore default tiles	Standardkacheln wiederherstellen	Вернуть исходные плитки
+Stabilizacja S/M (2 s)	Stabilise S/M (2 s)	S/M stabilisieren (2 s)	Стабилизация S/M (2 с)
+Moc przy 100% Sport Display	Sport display power at 100%	Sportanzeige bei 100 %	Мощность при 100% на спорт-дисплее
+B58 · ZF 8HP | Parametry silnika i skrzyni	B58 · ZF 8HP | Engine and transmission data	B58 · ZF 8HP | Motor- und Getriebedaten	B58 · ZF 8HP | Двигатель и коробка передач

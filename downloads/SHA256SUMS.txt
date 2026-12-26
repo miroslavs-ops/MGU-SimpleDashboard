@@ -1,0 +1,4 @@
+9e757e789f7c70d7d3a247b5696dba47c4ed18bba16479aacfdee71224dcc1ea  MGU-SimpleDashboard-0.8.1-DE-USB.zip
+afcac66897de89681c909090a3b95bf0d8cae44bc667985eb8a95af2ae01d71e  MGU-SimpleDashboard-0.8.1-EN-USB.zip
+dc2af1191e0e5a86ddb44fbc1330dbcfa248077db53f97ac169cb1d2d9761060  MGU-SimpleDashboard-0.8.1-PL-USB.zip
+14214b4ce426be98b34b349f5302b1cb84e17dc915cf7a8d7c629e446ce826e0  MGU-SimpleDashboard-0.8.1-RU-USB.zip

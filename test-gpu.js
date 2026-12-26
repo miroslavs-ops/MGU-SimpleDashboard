@@ -1,0 +1,36 @@
+'use strict';
+const fs=require('fs'),path=require('path'),assert=require('assert').strict;
+const out=path.resolve('verify/gpu080');
+fs.mkdirSync(out,{recursive:true});
+process.env.MGU_RENDERD_FILE=path.join(out,'frames.bin');
+const {headUnit}=require('./kit/tools/hu-stub');
+const hu=headUnit(path.resolve('dist/simple_dashboard'),{fresh:true,dataDir:out,image:async()=>{}});
+async function run(){
+    hu.start();
+    await new Promise(resolve=>setTimeout(resolve,200));
+    hu.settings.set('resetTiles',true);
+    await hu.loopFn();
+    const d=hu.display;
+    assert.ok(d.own());
+    assert.equal(d.pageTargets.length,6);
+    d.pageTargets[1].run();
+    assert.ok(d.sheet);
+    assert.equal(d.sheetTargets.length,8);
+    const select=i=>d._sheetResult(()=>d.sheetTargets[i].act());
+    select(4);
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(d.sheet.rows()[0].key,'hpfp');
+    d.sheet.move(1);
+    d._sheetResult(()=>d.sheet.press());
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.ok(!d.sheet);
+    const read=()=>JSON.parse(fs.readFileSync(path.join(out,'tiles.json')));
+    assert.equal(read()[1],'lpfp');
+    await hu.loopFn();
+    d.pageTargets[1].run();
+    select(7);
+    await new Promise(resolve=>setImmediate(resolve));
+    assert.equal(read()[1],null);
+    console.log('PASS: GPU targets, category, controller press, close and clear');
+}
+run().then(()=>process.exit(0)).catch(e=>{console.error(e);process.exit(1);});
