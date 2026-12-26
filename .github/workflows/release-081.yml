@@ -1,0 +1,35 @@
+name: Publish MGU-SimpleDashboard 0.8.1
+on:
+  push:
+    branches: [release-0.8.1]
+    paths: ['.github/workflows/release-081.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'miroslavs-ops/MGU-SimpleDashboard' && github.actor == 'miroslavs-ops'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Verify the published packages from the original release commit
+        run: |
+          git init -q .
+          git fetch --depth=1 https://github.com/miroslavs-ops/MGU-SimpleDashboard.git 2beeef6d27b50bfad3a266190200539f454d369b
+          git checkout --detach FETCH_HEAD
+          test "$(git rev-parse HEAD)" = "2beeef6d27b50bfad3a266190200539f454d369b"
+          cd downloads
+          sha256sum --check --strict SHA256SUMS.txt
+          for lang in PL EN DE RU; do
+            unzip -tq "MGU-SimpleDashboard-0.8.1-$lang-USB.zip"
+          done
+      - name: Publish four USB archives and verify the downloads
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: miroslavs-ops/MGU-SimpleDashboard
+        run: |
+          cd downloads
+          gh release create v0.8.1 --target 2beeef6d27b50bfad3a266190200539f454d369b --title "MGU-SimpleDashboard 0.8.1" --notes-file RELEASE.md MGU-SimpleDashboard-0.8.1-{PL,EN,DE,RU}-USB.zip SHA256SUMS.txt
+          gh release download v0.8.1 --dir check
+          cmp SHA256SUMS.txt check/SHA256SUMS.txt
+          cd check
+          sha256sum --check --strict SHA256SUMS.txt
