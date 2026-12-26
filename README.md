@@ -15,7 +15,7 @@ Choose **one** USB archive. All four editions share the same application ID, ver
 | Deutsch | [USB ZIP](https://github.com/miroslavs-ops/MGU-SimpleDashboard/releases/download/v0.8.1/MGU-SimpleDashboard-0.8.1-DE-USB.zip) | [Dashboard](previews/de/default.png) | [Groups](previews/de/groups.png) · [Fuel](previews/de/fuel.png) · [Empty tile](previews/de/empty.png) | [Cylinders and tyres](previews/de/multi.png) |
 | Русский | [USB ZIP](https://github.com/miroslavs-ops/MGU-SimpleDashboard/releases/download/v0.8.1/MGU-SimpleDashboard-0.8.1-RU-USB.zip) | [Dashboard](previews/ru/default.png) | [Groups](previews/ru/groups.png) · [Fuel](previews/ru/fuel.png) · [Empty tile](previews/ru/empty.png) | [Cylinders and tyres](previews/ru/multi.png) |
 
-[Installation in PL, EN, DE and RU](downloads/RELEASE.md) · [SHA-256 checksums](https://github.com/miroslavs-ops/MGU-SimpleDashboard/releases/download/v0.8.1/SHA256SUMS.txt) · [Polska instrukcja](docs/PL.md)
+[Installation in PL, EN, DE and RU](https://github.com/miroslavs-ops/MGU-SimpleDashboard/releases/tag/v0.8.1) · [SHA-256 checksums](https://github.com/miroslavs-ops/MGU-SimpleDashboard/releases/download/v0.8.1/SHA256SUMS.txt) · [Polska instrukcja](docs/PL.md)
 
 ## Install and customise
 
